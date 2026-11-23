@@ -4,7 +4,7 @@ nazwa_en: "Topology"
 prowadzacy_ze_spisu:
   - "_cms/pracownicy/grzegorz-plebanek.yml"
 prowadzacy_spoza: []
-kontakt: "Piotr.Borodulin-Nadzieja@math.uni.wroc.pl"
+kontakt: "Grzegorz.Plebanek@math.uni.wroc.pl"
 archiwum: "http://www.math.uni.wroc.pl/~pborod/seminarium/"
 zaklad: "teoria-mnogosci-i-topologia"
 aktywne: true
